@@ -1,0 +1,41 @@
+{
+  "name": "shein-product-importer",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Proof-of-concept SHEIN shared-cart product extractor.",
+  "type": "module",
+  "scripts": {
+    "extract": "tsx src/index.ts",
+    "server": "tsx src/server.ts",
+    "dev:web": "npm --prefix web run dev",
+    "test:web": "npm --prefix web run test",
+    "inspect-images": "tsx src/inspectImages.ts",
+    "inspect": "tsx src/inspect.ts",
+    "investigate": "tsx src/investigate.ts",
+    "capture-cart-share": "tsx src/captureCartShare.ts",
+    "typecheck": "tsc --noEmit",
+    "typecheck:web": "npm --prefix web run typecheck",
+    "test": "tsx --test tests/**/*.test.ts",
+    "db:reset": "tsx scripts/resetDatabase.ts",
+    "postinstall": "playwright install chromium"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@google/genai": "^1.52.0",
+    "@supabase/supabase-js": "^2.112.4",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "playwright": "^1.55.0",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/node": "^24.13.3",
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.2"
+  }
+}

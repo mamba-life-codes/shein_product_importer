@@ -1,0 +1,851 @@
+{
+  "code": "0",
+  "msg": "ok",
+  "info": {
+    "title": "Items shared by <span style=\"font-weight:bold\">e**</span>",
+    "allProductSize": 83,
+    "normalProducts": [
+      {
+        "actTags": [
+          {
+            "tagType": "fivestar",
+            "actionDataTagShow": "1",
+            "tagName": "100+ 5-star reviews",
+            "tagColor": "#B46F14",
+            "bgColor": "#FFFFFF",
+            "icon": "https://img.ltwebstatic.com/images3_ccc/2024/09/13/e3/1726235385824b8d7399918e3fffc60bc18799961b.png",
+            "tagId": "3726",
+            "appTraceInfo": "show_behavior_label_03_3726_100+_5-star_reviews",
+            "hasAvailableTag": "1"
+          }
+        ],
+        "soldOutStatus": false,
+        "productStockCheckLog": "goodsId| 186629660, goodsSn| sj2305294564550850, mallCode| 1, isSale| 1, stock| 999",
+        "goods_id": "186629660",
+        "goods_sn": "sj2305294564550850",
+        "goods_img": "//img.ltwebstatic.com/v4/j/spmp/2025/09/15/1f/17579231882669dcc6565982332bd224344daa9f3f.jpg",
+        "goods_name": "1pc Velvet Ring Boxes, Earring Pendant Jewelry Case, Ring Earrings Gift Boxes, Jewellry Display",
+        "stock": "999",
+        "store_code": "2229722529",
+        "business_model": "0",
+        "mall_code": "1",
+        "is_on_sale": 1,
+        "retailPrice": {
+          "amount": "2.00",
+          "amountWithSymbol": "$2.00",
+          "usdAmount": "2.00",
+          "usdAmountWithSymbol": "$2.00",
+          "priceShowStyle": "2"
+        },
+        "salePrice": {
+          "amount": "1.86",
+          "amountWithSymbol": "$1.86",
+          "usdAmount": "1.86",
+          "usdAmountWithSymbol": "$1.86",
+          "priceShowStyle": "1"
+        },
+        "discountPrice": {
+          "amount": "0.14",
+          "amountWithSymbol": "$0.14",
+          "usdAmount": "0.14",
+          "usdAmountWithSymbol": "$0.14",
+          "priceShowStyle": "0"
+        },
+        "isInversion": "1",
+        "retailDiscountPrice": {
+          "amount": "0.14",
+          "amountWithSymbol": "$0.14",
+          "usdAmount": "0.14",
+          "usdAmountWithSymbol": "$0.14",
+          "priceShowStyle": "0"
+        },
+        "retailDiscountPercent": "7",
+        "suggestedSalePriceInfo": {
+          "suggestedSalePrice": {
+            "amount": "2.00",
+            "amountWithSymbol": "$2.00",
+            "usdAmount": "2.00",
+            "usdAmountWithSymbol": "$2.00",
+            "priceShowStyle": "2"
+          }
+        },
+        "isNewCoupon": "0",
+        "isSrpInversion": "1",
+        "srpDiscount": "0",
+        "srpDiscountPrice": {
+          "amount": "0.00",
+          "amountWithSymbol": "$0.00",
+          "usdAmount": "0.00",
+          "usdAmountWithSymbol": "$0.00",
+          "priceShowStyle": "0"
+        },
+        "unit_discount": "7",
+        "original_discount": "0",
+        "promotionInfo": [
+          {
+            "typeId": "31",
+            "startTimestamp": "1787500800",
+            "id": "69592855",
+            "mall_code": "1",
+            "category_info": [],
+            "every_body_price_type": "1",
+            "endTime": "2026-09-07 23:59:59",
+            "isReturn": "1",
+            "endTimestamp": "1788796799",
+            "isFullShop": "0",
+            "isDeletePromotion": "0",
+            "isAddBuy": "",
+            "singleNum": "0",
+            "singleRemainNum": "",
+            "saleNumScene": "",
+            "buyLimitType": "",
+            "language_key": "",
+            "aggregateMemberResult": {},
+            "promotionActivityPriority": 0,
+            "promotion_logo_type": "0",
+            "pool_list": [],
+            "max_discount_convert_by_app_currency": {
+              "amount": "0.00",
+              "amountWithSymbol": "$0.00",
+              "usdAmount": "0.00",
+              "usdAmountWithSymbol": "$0.00",
+              "priceShowStyle": "0"
+            }
+          }
+        ],
+        "productTags": [],
+        "productTips": [],
+        "quickship": "0",
+        "coupon_prices": [],
+        "is_clearance": "0",
+        "grade_enums": [],
+        "sku_code": "I82er3d5sc61",
+        "showUnitPriceInfo": {
+          "price": {
+            "amount": "1.86",
+            "amountWithSymbol": "$1.86",
+            "usdAmount": "1.86",
+            "usdAmountWithSymbol": "$1.86",
+            "priceShowStyle": "1"
+          },
+          "priceColor": "#F93A00"
+        },
+        "priceData": {
+          "originalPrice": {
+            "price": {
+              "amount": "2.00",
+              "amountWithSymbol": "$2.00",
+              "usdAmount": "2.00",
+              "usdAmountWithSymbol": "$2.00",
+              "priceShowStyle": "2"
+            },
+            "color": "#767676",
+            "crossed": "1",
+            "style": "forceHorizon"
+          },
+          "unitPrice": {
+            "price": {
+              "amount": "1.86",
+              "amountWithSymbol": "$1.86",
+              "usdAmount": "1.86",
+              "usdAmountWithSymbol": "$1.86",
+              "priceShowStyle": "1"
+            },
+            "color": "#F93A00",
+            "crossed": "0"
+          },
+          "priceIcon": {},
+          "priceTags": [],
+          "priceMode": "normal"
+        },
+        "discountSubscript": {
+          "value": "-7%",
+          "textColor": "#FFFFFF",
+          "backgroundColor": "#222222",
+          "style": "2"
+        },
+        "itemSku": "",
+        "goodsAttr": "Multicolor / Cowboy Hat Ring Box-red",
+        "isShowReselect": "0",
+        "reselectTip": "Other colors or sizes are available",
+        "isShowSimilar": "0",
+        "actTag": {
+          "tagType": "fivestar",
+          "actionDataTagShow": "1",
+          "tagName": "100+ 5-star reviews",
+          "tagColor": "#B46F14",
+          "bgColor": "#FFFFFF",
+          "icon": "https://img.ltwebstatic.com/images3_ccc/2024/09/13/e3/1726235385824b8d7399918e3fffc60bc18799961b.png",
+          "tagId": "3726",
+          "appTraceInfo": "show_behavior_label_03_3726_100+_5-star_reviews",
+          "hasAvailableTag": "1"
+        }
+      },
+      {
+        "actTags": [
+          {
+            "tagType": "fivestar",
+            "actionDataTagShow": "1",
+            "tagName": "100+ 5-star reviews",
+            "tagColor": "#B46F14",
+            "bgColor": "#FFFFFF",
+            "icon": "https://img.ltwebstatic.com/images3_ccc/2024/09/13/e3/1726235385824b8d7399918e3fffc60bc18799961b.png",
+            "tagId": "3726",
+            "appTraceInfo": "show_behavior_label_03_3726_100+_5-star_reviews",
+            "hasAvailableTag": "1"
+          }
+        ],
+        "soldOutStatus": false,
+        "productStockCheckLog": "goodsId| 186629660, goodsSn| sj2305294564550850, mallCode| 1, isSale| 1, stock| 999",
+        "goods_id": "186629660",
+        "goods_sn": "sj2305294564550850",
+        "goods_img": "//img.ltwebstatic.com/v4/j/spmp/2025/09/15/1f/17579231882669dcc6565982332bd224344daa9f3f.jpg",
+        "goods_name": "1pc Velvet Ring Boxes, Earring Pendant Jewelry Case, Ring Earrings Gift Boxes, Jewellry Display",
+        "stock": "999",
+        "store_code": "2229722529",
+        "business_model": "0",
+        "mall_code": "1",
+        "is_on_sale": 1,
+        "retailPrice": {
+          "amount": "2.00",
+          "amountWithSymbol": "$2.00",
+          "usdAmount": "2.00",
+          "usdAmountWithSymbol": "$2.00",
+          "priceShowStyle": "2"
+        },
+        "salePrice": {
+          "amount": "1.86",
+          "amountWithSymbol": "$1.86",
+          "usdAmount": "1.86",
+          "usdAmountWithSymbol": "$1.86",
+          "priceShowStyle": "1"
+        },
+        "discountPrice": {
+          "amount": "0.14",
+          "amountWithSymbol": "$0.14",
+          "usdAmount": "0.14",
+          "usdAmountWithSymbol": "$0.14",
+          "priceShowStyle": "0"
+        },
+        "isInversion": "1",
+        "retailDiscountPrice": {
+          "amount": "0.14",
+          "amountWithSymbol": "$0.14",
+          "usdAmount": "0.14",
+          "usdAmountWithSymbol": "$0.14",
+          "priceShowStyle": "0"
+        },
+        "retailDiscountPercent": "7",
+        "suggestedSalePriceInfo": {
+          "suggestedSalePrice": {
+            "amount": "2.00",
+            "amountWithSymbol": "$2.00",
+            "usdAmount": "2.00",
+            "usdAmountWithSymbol": "$2.00",
+            "priceShowStyle": "2"
+          }
+        },
+        "isNewCoupon": "0",
+        "isSrpInversion": "1",
+        "srpDiscount": "0",
+        "srpDiscountPrice": {
+          "amount": "0.00",
+          "amountWithSymbol": "$0.00",
+          "usdAmount": "0.00",
+          "usdAmountWithSymbol": "$0.00",
+          "priceShowStyle": "0"
+        },
+        "unit_discount": "7",
+        "original_discount": "0",
+        "promotionInfo": [
+          {
+            "typeId": "31",
+            "startTimestamp": "1787500800",
+            "id": "69592855",
+            "mall_code": "1",
+            "category_info": [],
+            "every_body_price_type": "1",
+            "endTime": "2026-09-07 23:59:59",
+            "isReturn": "1",
+            "endTimestamp": "1788796799",
+            "isFullShop": "0",
+            "isDeletePromotion": "0",
+            "isAddBuy": "",
+            "singleNum": "0",
+            "singleRemainNum": "",
+            "saleNumScene": "",
+            "buyLimitType": "",
+            "language_key": "",
+            "aggregateMemberResult": {},
+            "promotionActivityPriority": 0,
+            "promotion_logo_type": "0",
+            "pool_list": [],
+            "max_discount_convert_by_app_currency": {
+              "amount": "0.00",
+              "amountWithSymbol": "$0.00",
+              "usdAmount": "0.00",
+              "usdAmountWithSymbol": "$0.00",
+              "priceShowStyle": "0"
+            }
+          }
+        ],
+        "productTags": [],
+        "productTips": [],
+        "quickship": "0",
+        "coupon_prices": [],
+        "is_clearance": "0",
+        "grade_enums": [],
+        "sku_code": "I82er3d5l8fo",
+        "showUnitPriceInfo": {
+          "price": {
+            "amount": "1.86",
+            "amountWithSymbol": "$1.86",
+            "usdAmount": "1.86",
+            "usdAmountWithSymbol": "$1.86",
+            "priceShowStyle": "1"
+          },
+          "priceColor": "#F93A00"
+        },
+        "priceData": {
+          "originalPrice": {
+            "price": {
+              "amount": "2.00",
+              "amountWithSymbol": "$2.00",
+              "usdAmount": "2.00",
+              "usdAmountWithSymbol": "$2.00",
+              "priceShowStyle": "2"
+            },
+            "color": "#767676",
+            "crossed": "1",
+            "style": "forceHorizon"
+          },
+          "unitPrice": {
+            "price": {
+              "amount": "1.86",
+              "amountWithSymbol": "$1.86",
+              "usdAmount": "1.86",
+              "usdAmountWithSymbol": "$1.86",
+              "priceShowStyle": "1"
+            },
+            "color": "#F93A00",
+            "crossed": "0"
+          },
+          "priceIcon": {},
+          "priceTags": [],
+          "priceMode": "normal"
+        },
+        "discountSubscript": {
+          "value": "-7%",
+          "textColor": "#FFFFFF",
+          "backgroundColor": "#222222",
+          "style": "2"
+        },
+        "itemSku": "",
+        "goodsAttr": "Multicolor / Cowboy Hat Ring Box-blue",
+        "isShowReselect": "0",
+        "reselectTip": "Other colors or sizes are available",
+        "isShowSimilar": "0",
+        "actTag": {
+          "tagType": "fivestar",
+          "actionDataTagShow": "1",
+          "tagName": "100+ 5-star reviews",
+          "tagColor": "#B46F14",
+          "bgColor": "#FFFFFF",
+          "icon": "https://img.ltwebstatic.com/images3_ccc/2024/09/13/e3/1726235385824b8d7399918e3fffc60bc18799961b.png",
+          "tagId": "3726",
+          "appTraceInfo": "show_behavior_label_03_3726_100+_5-star_reviews",
+          "hasAvailableTag": "1"
+        }
+      },
+      {
+        "actTags": [
+          {
+            "tagType": "fivestar",
+            "actionDataTagShow": "1",
+            "tagName": "100+ 5-star reviews",
+            "tagColor": "#B46F14",
+            "bgColor": "#FFFFFF",
+            "icon": "https://img.ltwebstatic.com/images3_ccc/2024/09/13/e3/1726235385824b8d7399918e3fffc60bc18799961b.png",
+            "tagId": "3726",
+            "appTraceInfo": "show_behavior_label_03_3726_100+_5-star_reviews",
+            "hasAvailableTag": "1"
+          }
+        ],
+        "soldOutStatus": false,
+        "productStockCheckLog": "goodsId| 186629660, goodsSn| sj2305294564550850, mallCode| 1, isSale| 1, stock| 999",
+        "goods_id": "186629660",
+        "goods_sn": "sj2305294564550850",
+        "goods_img": "//img.ltwebstatic.com/v4/j/spmp/2025/09/15/1f/17579231882669dcc6565982332bd224344daa9f3f.jpg",
+        "goods_name": "1pc Velvet Ring Boxes, Earring Pendant Jewelry Case, Ring Earrings Gift Boxes, Jewellry Display",
+        "stock": "999",
+        "store_code": "2229722529",
+        "business_model": "0",
+        "mall_code": "1",
+        "is_on_sale": 1,
+        "retailPrice": {
+          "amount": "2.00",
+          "amountWithSymbol": "$2.00",
+          "usdAmount": "2.00",
+          "usdAmountWithSymbol": "$2.00",
+          "priceShowStyle": "2"
+        },
+        "salePrice": {
+          "amount": "1.86",
+          "amountWithSymbol": "$1.86",
+          "usdAmount": "1.86",
+          "usdAmountWithSymbol": "$1.86",
+          "priceShowStyle": "1"
+        },
+        "discountPrice": {
+          "amount": "0.14",
+          "amountWithSymbol": "$0.14",
+          "usdAmount": "0.14",
+          "usdAmountWithSymbol": "$0.14",
+          "priceShowStyle": "0"
+        },
+        "isInversion": "1",
+        "retailDiscountPrice": {
+          "amount": "0.14",
+          "amountWithSymbol": "$0.14",
+          "usdAmount": "0.14",
+          "usdAmountWithSymbol": "$0.14",
+          "priceShowStyle": "0"
+        },
+        "retailDiscountPercent": "7",
+        "suggestedSalePriceInfo": {
+          "suggestedSalePrice": {
+            "amount": "2.00",
+            "amountWithSymbol": "$2.00",
+            "usdAmount": "2.00",
+            "usdAmountWithSymbol": "$2.00",
+            "priceShowStyle": "2"
+          }
+        },
+        "isNewCoupon": "0",
+        "isSrpInversion": "1",
+        "srpDiscount": "0",
+        "srpDiscountPrice": {
+          "amount": "0.00",
+          "amountWithSymbol": "$0.00",
+          "usdAmount": "0.00",
+          "usdAmountWithSymbol": "$0.00",
+          "priceShowStyle": "0"
+        },
+        "unit_discount": "7",
+        "original_discount": "0",
+        "promotionInfo": [
+          {
+            "typeId": "31",
+            "startTimestamp": "1787500800",
+            "id": "69592855",
+            "mall_code": "1",
+            "category_info": [],
+            "every_body_price_type": "1",
+            "endTime": "2026-09-07 23:59:59",
+            "isReturn": "1",
+            "endTimestamp": "1788796799",
+            "isFullShop": "0",
+            "isDeletePromotion": "0",
+            "isAddBuy": "",
+            "singleNum": "0",
+            "singleRemainNum": "",
+            "saleNumScene": "",
+            "buyLimitType": "",
+            "language_key": "",
+            "aggregateMemberResult": {},
+            "promotionActivityPriority": 0,
+            "promotion_logo_type": "0",
+            "pool_list": [],
+            "max_discount_convert_by_app_currency": {
+              "amount": "0.00",
+              "amountWithSymbol": "$0.00",
+              "usdAmount": "0.00",
+              "usdAmountWithSymbol": "$0.00",
+              "priceShowStyle": "0"
+            }
+          }
+        ],
+        "productTags": [],
+        "productTips": [],
+        "quickship": "0",
+        "coupon_prices": [],
+        "is_clearance": "0",
+        "grade_enums": [],
+        "sku_code": "I82er3d5d59k",
+        "showUnitPriceInfo": {
+          "price": {
+            "amount": "1.86",
+            "amountWithSymbol": "$1.86",
+            "usdAmount": "1.86",
+            "usdAmountWithSymbol": "$1.86",
+            "priceShowStyle": "1"
+          },
+          "priceColor": "#F93A00"
+        },
+        "priceData": {
+          "originalPrice": {
+            "price": {
+              "amount": "2.00",
+              "amountWithSymbol": "$2.00",
+              "usdAmount": "2.00",
+              "usdAmountWithSymbol": "$2.00",
+              "priceShowStyle": "2"
+            },
+            "color": "#767676",
+            "crossed": "1",
+            "style": "forceHorizon"
+          },
+          "unitPrice": {
+            "price": {
+              "amount": "1.86",
+              "amountWithSymbol": "$1.86",
+              "usdAmount": "1.86",
+              "usdAmountWithSymbol": "$1.86",
+              "priceShowStyle": "1"
+            },
+            "color": "#F93A00",
+            "crossed": "0"
+          },
+          "priceIcon": {},
+          "priceTags": [],
+          "priceMode": "normal"
+        },
+        "discountSubscript": {
+          "value": "-7%",
+          "textColor": "#FFFFFF",
+          "backgroundColor": "#222222",
+          "style": "2"
+        },
+        "itemSku": "",
+        "goodsAttr": "Multicolor / Cowboy Hat Ring Box - Black",
+        "isShowReselect": "0",
+        "reselectTip": "Other colors or sizes are available",
+        "isShowSimilar": "0",
+        "actTag": {
+          "tagType": "fivestar",
+          "actionDataTagShow": "1",
+          "tagName": "100+ 5-star reviews",
+          "tagColor": "#B46F14",
+          "bgColor": "#FFFFFF",
+          "icon": "https://img.ltwebstatic.com/images3_ccc/2024/09/13/e3/1726235385824b8d7399918e3fffc60bc18799961b.png",
+          "tagId": "3726",
+          "appTraceInfo": "show_behavior_label_03_3726_100+_5-star_reviews",
+          "hasAvailableTag": "1"
+        }
+      }
+    ],
+    "unavailable": [
+      {
+        "soldOutStatus": true,
+        "productStockCheckLog": "goodsId| 60018410, goodsSn| sh2404083098352585, mallCode| 1, isSale| 1, stock| 0",
+        "goods_id": "60018410",
+        "goods_sn": "sh2404083098352585",
+        "goods_img": "//img.ltwebstatic.com/images3_spmp/2025/03/04/d7/1741085192256c075e8f09fef317eaf73e56dc6684.jpg",
+        "goodsImgInfo": {
+          "originUrl": "//img.ltwebstatic.com/images3_spmp/2025/03/04/d7/1741085192256c075e8f09fef317eaf73e56dc6684.jpg",
+          "url": "//img.ltwebstatic.com/images3_spmp/2025/03/04/d7/1741085192256c075e8f09fef317eaf73e56dc6684_cropg_center.jpg",
+          "processType": "cropg_center",
+          "appTraceInfo": "photo_cut_1"
+        },
+        "goods_name": "1pc Luxury Bracelet Box With LED Light, Ring Box, Pendant Box, Rectangular Black Velvet Lined Jewelry Storage Box, Elegant Gift Box, Suitable For Proposal, Engagement, Wedding And Holiday Gifts",
+        "stock": "0",
+        "store_code": "1954824641",
+        "business_model": "0",
+        "mall_code": "1",
+        "is_on_sale": 1,
+        "retailPrice": {
+          "amount": "6.70",
+          "amountWithSymbol": "$6.70",
+          "usdAmount": "6.70",
+          "usdAmountWithSymbol": "$6.70",
+          "priceShowStyle": "6"
+        },
+        "salePrice": {
+          "amount": "5.36",
+          "amountWithSymbol": "$5.36",
+          "usdAmount": "5.36",
+          "usdAmountWithSymbol": "$5.36",
+          "priceShowStyle": "5"
+        },
+        "discountPrice": {
+          "amount": "1.34",
+          "amountWithSymbol": "$1.34",
+          "usdAmount": "1.34",
+          "usdAmountWithSymbol": "$1.34",
+          "priceShowStyle": "1"
+        },
+        "isInversion": "1",
+        "retailDiscountPrice": {
+          "amount": "1.34",
+          "amountWithSymbol": "$1.34",
+          "usdAmount": "1.34",
+          "usdAmountWithSymbol": "$1.34",
+          "priceShowStyle": "1"
+        },
+        "retailDiscountPercent": "20",
+        "suggestedSalePriceInfo": {
+          "suggestedSalePrice": {
+            "amount": "6.70",
+            "amountWithSymbol": "$6.70",
+            "usdAmount": "6.70",
+            "usdAmountWithSymbol": "$6.70",
+            "priceShowStyle": "6"
+          }
+        },
+        "isNewCoupon": "0",
+        "isSrpInversion": "1",
+        "srpDiscount": "0",
+        "srpDiscountPrice": {
+          "amount": "0.00",
+          "amountWithSymbol": "$0.00",
+          "usdAmount": "0.00",
+          "usdAmountWithSymbol": "$0.00",
+          "priceShowStyle": "0"
+        },
+        "unit_discount": "20",
+        "original_discount": "0",
+        "promotionInfo": [
+          {
+            "typeId": "31",
+            "startTimestamp": "1785513600",
+            "id": "68389215",
+            "mall_code": "1",
+            "category_info": [],
+            "every_body_price_type": "1",
+            "endTime": "2026-08-31 23:59:59",
+            "isReturn": "1",
+            "endTimestamp": "1788191999",
+            "isFullShop": "0",
+            "isDeletePromotion": "0",
+            "isAddBuy": "",
+            "singleNum": "0",
+            "singleRemainNum": "",
+            "saleNumScene": "",
+            "buyLimitType": "",
+            "language_key": "",
+            "aggregateMemberResult": {},
+            "promotionActivityPriority": 0,
+            "promotion_logo_type": "9",
+            "pool_list": [],
+            "max_discount_convert_by_app_currency": {
+              "amount": "0.00",
+              "amountWithSymbol": "$0.00",
+              "usdAmount": "0.00",
+              "usdAmountWithSymbol": "$0.00",
+              "priceShowStyle": "0"
+            }
+          }
+        ],
+        "productTags": [],
+        "productTips": [],
+        "quickship": "0",
+        "coupon_prices": [],
+        "is_clearance": "0",
+        "grade_enums": [],
+        "sku_code": "I36yx78ffxhu",
+        "showUnitPriceInfo": {
+          "price": {
+            "amount": "5.36",
+            "amountWithSymbol": "$5.36",
+            "usdAmount": "5.36",
+            "usdAmountWithSymbol": "$5.36",
+            "priceShowStyle": "5"
+          },
+          "priceColor": "#F93A00"
+        },
+        "priceData": {
+          "originalPrice": {
+            "price": {
+              "amount": "6.70",
+              "amountWithSymbol": "$6.70",
+              "usdAmount": "6.70",
+              "usdAmountWithSymbol": "$6.70",
+              "priceShowStyle": "6"
+            },
+            "color": "#767676",
+            "crossed": "1",
+            "style": "forceHorizon"
+          },
+          "unitPrice": {
+            "price": {
+              "amount": "5.36",
+              "amountWithSymbol": "$5.36",
+              "usdAmount": "5.36",
+              "usdAmountWithSymbol": "$5.36",
+              "priceShowStyle": "5"
+            },
+            "color": "#F93A00",
+            "crossed": "0"
+          },
+          "priceIcon": {},
+          "priceTags": [],
+          "priceMode": "normal"
+        },
+        "discountSubscript": {
+          "value": "-20%",
+          "textColor": "#FFFFFF",
+          "backgroundColor": "#222222",
+          "style": "2"
+        },
+        "itemSku": "",
+        "goodsAttr": "Purple / Necklace Box",
+        "isShowReselect": "0",
+        "reselectTip": "Other colors or sizes are available",
+        "isShowSimilar": "1"
+      },
+      {
+        "soldOutStatus": true,
+        "productStockCheckLog": "goodsId| 528410510, goodsSn| sh260715102804002010238, mallCode| 1, isSale| 1, stock| 0",
+        "goods_id": "528410510",
+        "goods_sn": "sh260715102804002010238",
+        "goods_img": "//img.ltwebstatic.com/v4/j/spmp/2026/07/15/0a/1784082507b65ce891791f7be6485e2d578897e356_square.jpg",
+        "goods_name": "1pc Mini Handbag-Shaped Velvet Ring Box Set, Cute Elegant Pink Rectangular Braided Handle Single Ring Storage Jewelry Gift Box For Wedding Proposal Valentine's Day Birthday",
+        "stock": "0",
+        "store_code": "2029981023",
+        "business_model": "0",
+        "mall_code": "1",
+        "is_on_sale": 1,
+        "retailPrice": {
+          "amount": "2.90",
+          "amountWithSymbol": "$2.90",
+          "usdAmount": "2.90",
+          "usdAmountWithSymbol": "$2.90",
+          "priceShowStyle": "2"
+        },
+        "salePrice": {
+          "amount": "2.68",
+          "amountWithSymbol": "$2.68",
+          "usdAmount": "2.68",
+          "usdAmountWithSymbol": "$2.68",
+          "priceShowStyle": "2"
+        },
+        "discountPrice": {
+          "amount": "0.22",
+          "amountWithSymbol": "$0.22",
+          "usdAmount": "0.22",
+          "usdAmountWithSymbol": "$0.22",
+          "priceShowStyle": "0"
+        },
+        "isInversion": "1",
+        "retailDiscountPrice": {
+          "amount": "0.22",
+          "amountWithSymbol": "$0.22",
+          "usdAmount": "0.22",
+          "usdAmountWithSymbol": "$0.22",
+          "priceShowStyle": "0"
+        },
+        "retailDiscountPercent": "8",
+        "suggestedSalePriceInfo": {
+          "suggestedSalePrice": {
+            "amount": "2.90",
+            "amountWithSymbol": "$2.90",
+            "usdAmount": "2.90",
+            "usdAmountWithSymbol": "$2.90",
+            "priceShowStyle": "2"
+          }
+        },
+        "isNewCoupon": "0",
+        "isSrpInversion": "1",
+        "srpDiscount": "0",
+        "srpDiscountPrice": {
+          "amount": "0.00",
+          "amountWithSymbol": "$0.00",
+          "usdAmount": "0.00",
+          "usdAmountWithSymbol": "$0.00",
+          "priceShowStyle": "0"
+        },
+        "unit_discount": "8",
+        "original_discount": "0",
+        "promotionInfo": [
+          {
+            "typeId": "31",
+            "startTimestamp": "1787500800",
+            "id": "69592855",
+            "mall_code": "1",
+            "category_info": [],
+            "every_body_price_type": "1",
+            "endTime": "2026-09-07 23:59:59",
+            "isReturn": "1",
+            "endTimestamp": "1788796799",
+            "isFullShop": "0",
+            "isDeletePromotion": "0",
+            "isAddBuy": "",
+            "singleNum": "0",
+            "singleRemainNum": "",
+            "saleNumScene": "",
+            "buyLimitType": "",
+            "language_key": "",
+            "aggregateMemberResult": {},
+            "promotionActivityPriority": 0,
+            "promotion_logo_type": "0",
+            "pool_list": [],
+            "max_discount_convert_by_app_currency": {
+              "amount": "0.00",
+              "amountWithSymbol": "$0.00",
+              "usdAmount": "0.00",
+              "usdAmountWithSymbol": "$0.00",
+              "priceShowStyle": "0"
+            }
+          }
+        ],
+        "productTags": [],
+        "productTips": [],
+        "quickship": "0",
+        "coupon_prices": [],
+        "is_clearance": "0",
+        "grade_enums": [],
+        "sku_code": "I1mrlgp7tkicq4",
+        "showUnitPriceInfo": {
+          "price": {
+            "amount": "2.68",
+            "amountWithSymbol": "$2.68",
+            "usdAmount": "2.68",
+            "usdAmountWithSymbol": "$2.68",
+            "priceShowStyle": "2"
+          },
+          "priceColor": "#F93A00"
+        },
+        "priceData": {
+          "originalPrice": {
+            "price": {
+              "amount": "2.90",
+              "amountWithSymbol": "$2.90",
+              "usdAmount": "2.90",
+              "usdAmountWithSymbol": "$2.90",
+              "priceShowStyle": "2"
+            },
+            "color": "#767676",
+            "crossed": "1",
+            "style": "forceHorizon"
+          },
+          "unitPrice": {
+            "price": {
+              "amount": "2.68",
+              "amountWithSymbol": "$2.68",
+              "usdAmount": "2.68",
+              "usdAmountWithSymbol": "$2.68",
+              "priceShowStyle": "2"
+            },
+            "color": "#F93A00",
+            "crossed": "0"
+          },
+          "priceIcon": {},
+          "priceTags": [],
+          "priceMode": "normal"
+        },
+        "discountSubscript": {
+          "value": "-8%",
+          "textColor": "#FFFFFF",
+          "backgroundColor": "#222222",
+          "style": "2"
+        },
+        "itemSku": "",
+        "goodsAttr": "Multicolor / One Size Fits All / one-size",
+        "isShowReselect": "0",
+        "reselectTip": "Other colors or sizes are available",
+        "isShowSimilar": "1"
+      }
+    ],
+    "outStock": []
+  }
+}

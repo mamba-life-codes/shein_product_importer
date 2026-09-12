@@ -1,0 +1,8 @@
+node_modules/
+debug/
+dist/
+output/
+*.log
+.env
+.env.*
+!.env.example
